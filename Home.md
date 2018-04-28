@@ -1,1 +1,1 @@
-Welcome to the song wiki!
+[[Wiki Home Page]]
